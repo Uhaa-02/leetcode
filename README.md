@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Uhaa-02/leetcode/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Uhaa-02/leetcode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Uhaa-02/leetcode/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/Uhaa-02/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Uhaa-02/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Uhaa-02/leetcode/tree/master/0342-power-of-four) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Uhaa-02/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -549,4 +550,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Uhaa-02/leetcode/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Uhaa-02/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
